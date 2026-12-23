@@ -7,7 +7,8 @@
 This project demonstrates a complete data analytics workflow combining SQL for backend data extraction and querying with Microsoft Excel for data modeling, KPI tracking, and interactive dashboard visualization. The goal is to convert raw sales records into actionable business intelligence that helps management monitor revenue, profitability, and customer trends.
 
 🖼️ **Dashboard Preview**
-<img width="1327" height="416" alt="image" src="https://github.com/user-attachments/assets/5c3b46ca-5f1b-4c04-a795-2fd29c7b8401" />
+<img width="1317" height="414" alt="Sales_Dashboard" src="https://github.com/user-attachments/assets/8200d347-1f49-4e9f-9866-8eac7bcefcf1" />
+
 
 
 📈 **Key Performance Indicators (KPIs) Tracked**
