@@ -18,9 +18,7 @@ This project demonstrates a complete data analytics workflow combining SQL for b
 
 • **Total Orders & Quantity Sold**: Volume of customer orders and units moved.
 
-• **Average Order Value (AOV)**: Average revenue generated per customer order.
-
-• **Month-over-Month (MoM) Growth**: Sales performance comparison across time periods.
+• **Total units sold:** 
 
 🛠️ ****Tools & Workflow****
 
@@ -28,6 +26,8 @@ This project demonstrates a complete data analytics workflow combining SQL for b
 1.***SQL (Data Extraction, Cleaning & Analysis)***
 
 • **Data Cleaning**: Removed duplicate records, handled NULL values, and standardized date/text formats.
+
+• **Aggregate Functions**: count(),sum(),max().....
 
 
 2. **Microsoft Excel (Data Modeling & Dashboarding)**
